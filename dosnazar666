@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080d1a;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #10182a;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #142d55, #080d1a 70%);
+}
+
+.hero h1 {
+    font-size: 60px;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    color: #b8c5d9;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #00d9ff;
+    color: #080d1a;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 30px #00d9ff80;
+}
+
+.services {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #131f35;
+    padding: 40px 25px;
+    border-radius: 20px;
+    transition: .3s;
+    border: 1px solid #263958;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8c5d9;
+    line-height: 1.6;
+}
+
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background: #10182a;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8291a8;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXUS.</div>
+    <nav>
+        <a href="#home">Бош саҳифа</a>
+        <a href="#services">Хизматлар</a>
+        <a href="#contact">Алоқа</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Келажакни <span>биз билан</span> яратинг!</h1>
+    <p>Замонавий технологиялар ва чексиз имкониятлар дунёси.</p>
+    <a href="#services" class="btn">Бошлаш →</a>
+</section>
+
+<section class="services" id="services">
+    <h2>Бизнинг хизматлар</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌐 Web Design</h3>
+            <p>Замонавий ва профессионал веб-дизайн.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Development</h3>
+            <p>Тезкор ва қулай веб-сайтлар яратиш.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Innovation</h3>
+            <p>Бизнесингиз учун янги имкониятлар.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Биз билан боғланинг</h2>
+    <p>Сизнинг ғоянгиз — бизнинг илҳомимиз!</p>
+    <br>
+    <a href="mailto:info@example.com" class="btn">
+        Хабар юбориш
+    </a>
+</section>
+
+<footer>
+    © 2026 NEXUS. Барча ҳуқуқлар ҳимояланган.
+</footer>
+
+</body>
+</html>
+
+  
